@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import Hero from "./ArticleSections/Hero.jsx";
-import Quote from "./ArticleSections/Quote.jsx";
 import FormatSection from "./ArticleSections/FormatSection.jsx";
 import ContentSection from "./ArticleSections/ContentSection.jsx";
 import NumberSevenSection from "./ArticleSections/NumberSevenSection.jsx";
@@ -33,8 +32,6 @@ export default function Article() {
           <Hero />
 
           <main className="article">
-            <Quote />
-
             <div className="prose">
               <FormatSection />
               <ContentSection />
