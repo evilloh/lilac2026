@@ -17,7 +17,7 @@ export default function FormatSection() {
       <figure>
         <div className="media">
           <img
-            src="../images/cat1.JPEG"
+            src="/images/cat1.JPEG"
             alt="Sample header image"
             loading="lazy"
           />

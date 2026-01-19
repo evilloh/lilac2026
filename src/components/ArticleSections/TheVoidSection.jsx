@@ -12,11 +12,7 @@ export default function TheVoidSection() {
         really. Didn't wanna try any new jrpg. I… well, let me open the game
         pass again and see what's free.
       </p>
-      <img
-        src="../images/cat40.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat40.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         Toglietegli la tastiera porca miseria, questo é colpa vostra per fargli
         fare il presentation
@@ -30,11 +26,7 @@ export default function TheVoidSection() {
         But if I'm talking about the game right now it's because it didn't end
         there.
       </p>
-      <img
-        src="../images/cat41.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat41.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>zzzzzz</figcaption>
       <p>
         I don't remember well, but I spent between 10 and 20 hours to beat the
@@ -53,11 +45,7 @@ export default function TheVoidSection() {
         and again. <br /> But something had changed, and it wasn't just the new
         weapon that got unlocked... it was me.
       </p>
-      <img
-        src="../images/cat42.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat42.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         miseria ladra alessio le sappiamo giá ste cose, funzionano cosí tutti
         quei tipi di gioco sto perdendo PREZIOSI MINUTI DELLA MIA VITAAA
@@ -72,11 +60,7 @@ export default function TheVoidSection() {
         was slower and instead of dashing everything I was just dashing the
         bullets that were going to actually hit me.
       </p>
-      <img
-        src="../images/cat43.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat43.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         se só addormentati anche i fratelli lontani mannaggiatté
       </figcaption>
@@ -89,7 +73,7 @@ export default function TheVoidSection() {
         anche un po' troppo spoiler.
       </p>
       <img
-        src="../images/returnal.png"
+        src="/images/returnal.png"
         alt="Sample header image"
         loading="lazy"
       />
@@ -102,7 +86,7 @@ export default function TheVoidSection() {
         give the precision that make it much more fair.
       </p>
       <img
-        src="../images/returnal.jpg"
+        src="/images/returnal.jpg"
         alt="Sample header image"
         loading="lazy"
       />
@@ -118,7 +102,7 @@ export default function TheVoidSection() {
         guess it's a good design choice for marketing... ?)
       </p>
       <img
-        src="../images/returnal2.jpg"
+        src="/images/returnal2.jpg"
         alt="Sample header image"
         loading="lazy"
       />

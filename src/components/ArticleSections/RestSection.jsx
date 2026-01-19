@@ -2,7 +2,7 @@ export default function RestSection() {
   return (
     <section>
       <h2>What I didn't talk about:</h2>
-      <img src="../images/draw4.png" alt="Sample header image" loading="lazy" />
+      <img src="/images/draw4.png" alt="Sample header image" loading="lazy" />
       <figcaption>Monste hunter Dia presents "the others"</figcaption>
       <ul>
         <li>
@@ -28,7 +28,7 @@ export default function RestSection() {
           since I found the first a little boring this is even more boring
         </li>
         <img
-          src="../images/catsemifinal.jpeg"
+          src="/images/catsemifinal.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -59,7 +59,7 @@ export default function RestSection() {
         </li>
       </ul>
       <img
-        src="../images/catfinal.jpeg"
+        src="/images/catfinal.JPEG"
         alt="Sample header image"
         loading="lazy"
       />

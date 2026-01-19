@@ -19,7 +19,7 @@ export default function SoulsRant() {
 
           <section style={{ padding: "clamp(18px, 3.2vw, 34px)" }}>
             <img
-              src="../images/cat18.jpeg"
+              src="/images/cat18.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -39,7 +39,7 @@ export default function SoulsRant() {
             </p>
 
             <img
-              src="../images/cat19.jpeg"
+              src="/images/cat19.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -57,7 +57,7 @@ export default function SoulsRant() {
               in, and what is the trigger of the reward?
             </p>
             <img
-              src="../images/cat20.jpeg"
+              src="/images/cat20.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -74,7 +74,7 @@ export default function SoulsRant() {
               sometimes it's not, but it's all about reflexes.
             </p>
             <img
-              src="../images/cat21.jpeg"
+              src="/images/cat21.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -85,7 +85,7 @@ export default function SoulsRant() {
               or three hits at most if not healed usually end up killing you.
             </p>
             <img
-              src="../images/cat22.jpeg"
+              src="/images/cat22.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -99,7 +99,7 @@ export default function SoulsRant() {
               from each other.
             </p>
             <img
-              src="../images/cat23.jpeg"
+              src="/images/cat23.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -114,7 +114,7 @@ export default function SoulsRant() {
               instead of mettere su un piedistallo the actual skill challenge.
             </p>
             <img
-              src="../images/cat24.jpeg"
+              src="/images/cat24.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -141,7 +141,7 @@ export default function SoulsRant() {
             </p>
 
             <img
-              src="../images/cat26.jpeg"
+              src="/images/cat26.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -165,7 +165,7 @@ export default function SoulsRant() {
               go and fight the boss... what's the fucking deal then???
             </p>
             <img
-              src="../images/cat28.jpeg"
+              src="/images/cat28.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -180,7 +180,7 @@ export default function SoulsRant() {
               gives you a counterattack or saves you another turn.
             </p>
             <img
-              src="../images/cat29.jpeg"
+              src="/images/cat29.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -192,7 +192,7 @@ export default function SoulsRant() {
               injections.
             </p>
             <img
-              src="../images/cat299.jpeg"
+              src="/images/cat299.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -206,7 +206,7 @@ export default function SoulsRant() {
               and I am, but what I'm praising here is probably objectively true.
             </p>
             <img
-              src="../images/cat30.jpeg"
+              src="/images/cat30.JPEG"
               alt="Sample header image"
               loading="lazy"
             />
@@ -220,14 +220,14 @@ export default function SoulsRant() {
             <Dialog
               isOpen={isDialogOpen}
               onClose={() => setIsDialogOpen(false)}
-              imageSrc="../images/cat25.JPEG"
+              imageSrc="/images/cat25.JPEG"
               caption="this wasn't supposed to be clickable but I already sottolineato in strong it so I put another cat anyways"
             />
 
             <Dialog
               isOpen={isPiccoloDialogOpen}
               onClose={() => setIsPiccoloDialogOpen(false)}
-              imageSrc="../images/cat27.JPEG"
+              imageSrc="/images/cat27.JPEG"
               caption="Dia: PICCOLO INCISO?? CIOÉ SERVONO GLI INCISI ADESSO MALEDIZIONE??, Nit: Dio mio perdona i miei peccati cosa ho fatto per meritarmi questo"
             />
           </section>

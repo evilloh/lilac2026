@@ -4,7 +4,7 @@ export default function HonorableMentionsSection() {
       <h2>Honorable mention</h2>
       <div className="paragraph-with-image">
         <img
-          src="../images/draw1.png"
+          src="/images/draw1.png"
           alt="Drawing 1"
           className="paragraph-image"
         />
@@ -21,7 +21,7 @@ export default function HonorableMentionsSection() {
       </div>
       <div className="paragraph-with-image">
         <img
-          src="../images/draw2.png"
+          src="/images/draw2.png"
           alt="Drawing 2"
           className="paragraph-image"
         />
@@ -34,7 +34,7 @@ export default function HonorableMentionsSection() {
       </div>
       <div className="paragraph-with-image">
         <img
-          src="../images/draw3.png"
+          src="/images/draw3.png"
           alt="Drawing 3"
           className="paragraph-image"
         />
@@ -51,11 +51,7 @@ export default function HonorableMentionsSection() {
           this: I'm no six seven.
         </p>
       </div>
-      <img
-        src="../images/cat50.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat50.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         día ci hanno disegnateeee sono come una puttana franceseee
       </figcaption>
@@ -70,11 +66,7 @@ export default function HonorableMentionsSection() {
         After a while I think I get it: I don't get it. I I'm too old to enjoy
         these games that look almost unfinished to me.
       </p>
-      <img
-        src="../images/cat51.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat51.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>Sexy pose for honorable mentions</figcaption>
     </section>
   );

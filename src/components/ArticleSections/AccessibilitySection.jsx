@@ -2,22 +2,14 @@ export default function AccessibilitySection() {
   return (
     <section>
       <h2>What's my freaking problem with them</h2>
-      <img
-        src="../images/cat52.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat52.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>funky pose for accessibility section</figcaption>
       <p>
         So my issue, my deep hate and frustration towards those souls game comes
         from that childish sentiment of "I WANT TO ENJOY WHAT YOU ARE ENJOYING!
         IF I CAN'T THEN YOU SHOULDN'T!"
       </p>
-      <img
-        src="../images/cat53.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat53.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>ma sta ancora parlando dei souls like?</figcaption>
 
       <p>
@@ -28,11 +20,7 @@ export default function AccessibilitySection() {
         gameplay/loop is necessary to the soul and intention of the game, but
         many times it's not.
       </p>
-      <img
-        src="../images/cat54.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat54.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>sono stanco boss..</figcaption>
       <p>
         Why not just put an easier mode? Or some accessibility feature? I just
@@ -46,11 +34,7 @@ export default function AccessibilitySection() {
         each level that make the level more intriguing and difficult.
       </p>
 
-      <img
-        src="../images/cat55.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat55.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>zzzzzzzzzzzz HO DETTO ZZZZZZZZZZZZ</figcaption>
       <p>
         Things like "beat this level by turn 2", or "Push 3 enemies out the
@@ -59,11 +43,7 @@ export default function AccessibilitySection() {
         your game and you don't lock useful resouces behind a difficulty wall.
         GG.
       </p>
-      <img
-        src="../images/cat56.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat56.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>gg</figcaption>
     </section>
   );

@@ -9,7 +9,7 @@ export default function LetItOutSection() {
       src: "https://drive.google.com/thumbnail?id=1tKiPOMq2SBszNWn5BTHePuglkXuh30bV&sz=w2000",
       caption: "Cioé vabbé io non ci credo che sta immage é un in game render",
     },
-    { src: "../images/cat11.JPG", caption: "this is a cat too" },
+    { src: "/images/cat11.JPG", caption: "this is a cat too" },
   ];
 
   const handleImageClick = () => {
@@ -40,11 +40,7 @@ export default function LetItOutSection() {
         Silksong for Pezzo, the <strong>2026 LILAC</strong> for me is{" "}
         <strong>Clair Obscur: Expedition 33</strong>
       </p>
-      <img
-        src="../images/cat10.JPEG"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat10.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         El Tió ha regalado el lilac a Clair Obscur: Expedition 33
       </figcaption>

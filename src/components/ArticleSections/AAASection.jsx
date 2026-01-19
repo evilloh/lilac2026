@@ -19,7 +19,7 @@ export default function AAASection() {
         voglia di parryare bene, quindi I tried Demon's Soul remake. It has
         huuuuge scores on reviews, but it was a shitty experience.
         <img
-          src="../images/cat12.JPEG"
+          src="/images/cat12.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -42,11 +42,7 @@ export default function AAASection() {
       <p>
         God of War Ragnarok was next
         <br />
-        <img
-          src="../images/gow.JPEG"
-          alt="Sample header image"
-          loading="lazy"
-        />
+        <img src="/images/gow.JPEG" alt="Sample header image" loading="lazy" />
       </p>
       <figcaption>
         Ooops non ho voglia di andare a mettere la pennetta nella play per tirar
@@ -61,11 +57,7 @@ export default function AAASection() {
         myself for not pushing myself to play something that isn't that
         interesting? This is supposed to be fun, geez, who am I now, carlo??
       </p>
-      <img
-        src="../images/cat13.JPEG"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat13.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         Bigolo rappresenta la mia stanchezza mentale verso i videogiochi
       </figcaption>
@@ -73,7 +65,7 @@ export default function AAASection() {
       <Dialog
         isOpen={isDialogOpen}
         onClose={() => setIsDialogOpen(false)}
-        imageSrc="../images/ff7-2.jpg"
+        imageSrc="/images/ff7-2.jpg"
         caption="cioé porcoggiuda che gattuso possa incularmi se questo non é meraviglioso da vedere"
       />
     </section>

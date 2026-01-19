@@ -5,19 +5,19 @@ export default function ContentSection() {
   const [isTransitioning, setIsTransitioning] = useState(false);
 
   const slides = [
-    { image: "../images/cat2.JPEG", caption: "Was I tired?" },
-    { image: "../images/cat3.JPEG", caption: "I was tired." },
+    { image: "/images/cat2.JPEG", caption: "Was I tired?" },
+    { image: "/images/cat3.JPEG", caption: "I was tired." },
     {
-      image: "../images/cat4.JPEG",
+      image: "/images/cat4.JPEG",
       caption: "Omg I wasn't tired, it's the games that suck",
     },
-    { image: "../images/cat5.JPEG", caption: "Fuck every game suck now" },
-    { image: "../images/cat6.JPEG", caption: "I guess I'll just play LoL" },
+    { image: "/images/cat5.JPEG", caption: "Fuck every game suck now" },
+    { image: "/images/cat6.JPEG", caption: "I guess I'll just play LoL" },
     {
-      image: "../images/cat7.JPEG",
+      image: "/images/cat7.JPEG",
       caption: "Returnal was pretty good after all",
     },
-    { image: "../images/cat8.JPEG", caption: "Shit it's Lilac time" },
+    { image: "/images/cat8.JPEG", caption: "Shit it's Lilac time" },
   ];
 
   const handleImageClick = () => {

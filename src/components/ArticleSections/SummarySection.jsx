@@ -2,11 +2,7 @@ export default function SummarySection() {
   return (
     <section>
       <h2>Riassumendo un po'</h2>
-      <img
-        src="../images/cat45.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat45.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         Bigolo che giudica evilloh per scrivere "riassumendo" dopo 2 ore di
         lilac
@@ -21,11 +17,7 @@ export default function SummarySection() {
         cats. Yes, this is a timecrime, the cats weren't created yet when this
         was written but you've seen them already.
       </p>
-      <img
-        src="../images/cat46.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat46.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>Here's a present for reaching so far</figcaption>
     </section>
   );

@@ -11,7 +11,7 @@ export default function NumberSevenSection() {
         that there weren't ways to move around this but probably I didn't put
         the effort to rewire myself.
       </p>
-      <img src="../images/cat9.JPEG" alt="Sample header image" loading="lazy" />
+      <img src="/images/cat9.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>Mlmlmlml dick joke</figcaption>
     </section>
   );

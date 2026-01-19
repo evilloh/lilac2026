@@ -18,11 +18,7 @@ export default function WinnerSection() {
           ⌃
         </a>
       </h2>
-      <img
-        src="../images/cat14.JPEG"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat14.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>
         Una foto di un gatto davvero del 24 di aprile, bigolo is happy to see a
         particular game come out
@@ -39,11 +35,7 @@ export default function WinnerSection() {
         you get WOWed by the story, the art, the acting and you get introduced
         to the combat system.
         <br />
-        <img
-          src="../images/exp1.png"
-          alt="Sample header image"
-          loading="lazy"
-        />
+        <img src="/images/exp1.png" alt="Sample header image" loading="lazy" />
         <figcaption>
           This is the first area of the game basically, when you realise che da
           questo gioco ti puoi aspettare una grande storia
@@ -63,7 +55,7 @@ export default function WinnerSection() {
         game anyways, and it's one of those games that should be seen on youtube
         if not played.
       </p>
-      <img src="../images/exp2.png" alt="Sample header image" loading="lazy" />
+      <img src="/images/exp2.png" alt="Sample header image" loading="lazy" />
       <figcaption>Very beginning, very emotions</figcaption>
       <p>
         The characters are so well written, different and well acted that it
@@ -80,7 +72,7 @@ export default function WinnerSection() {
         work perfectly well together. And here, in my lilac, I'll be pesado and
         rompere i coglioni over how good it is.
       </p>
-      <img src="../images/cat15.jpg" alt="Sample header image" loading="lazy" />
+      <img src="/images/cat15.jpg" alt="Sample header image" loading="lazy" />
       <figcaption>
         Dia represents me explaining in italian how good exp33 is
       </figcaption>
@@ -113,7 +105,7 @@ export default function WinnerSection() {
         survive. <br />
         <br />
         <img
-          src="../images/cat31.jpeg"
+          src="/images/cat31.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -129,7 +121,7 @@ export default function WinnerSection() {
         drinking the potion". <br />
         <br />
         <img
-          src="../images/cat32.jpeg"
+          src="/images/cat32.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -149,7 +141,7 @@ export default function WinnerSection() {
         is directly tied to how many mana potions you have, which to me seems
         very shallow and simple. <br />
         <img
-          src="../images/cat34.jpeg"
+          src="/images/cat34.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -160,11 +152,7 @@ export default function WinnerSection() {
         mindfully. It gives depth and strategy to this kind of resources
         management in my opinion. <br />
         <br />
-        <img
-          src="../images/exp3.png"
-          alt="Sample header image"
-          loading="lazy"
-        />
+        <img src="/images/exp3.png" alt="Sample header image" loading="lazy" />
         <figcaption>
           an exp33 image, this is still a lilac alessio! such nice art design
           and detail even in the most hidden and common places
@@ -178,11 +166,7 @@ export default function WinnerSection() {
         all the parry attempt for the next enemy attack, in a proper human
         manner. <br />
         <br />
-        <img
-          src="../images/exp4.png"
-          alt="Sample header image"
-          loading="lazy"
-        />
+        <img src="/images/exp4.png" alt="Sample header image" loading="lazy" />
         <figcaption>simple, yet majestuoso</figcaption>
         <br />
         Another thing that I really love is how you don't need to wait{" "}
@@ -200,7 +184,7 @@ export default function WinnerSection() {
         <br />
         <br />
         <img
-          src="../images/cat35.jpeg"
+          src="/images/cat35.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -212,7 +196,7 @@ export default function WinnerSection() {
         and stay true to your genre.
         <br />
         <img
-          src="../images/cat36.jpeg"
+          src="/images/cat36.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -221,7 +205,7 @@ export default function WinnerSection() {
         best: the music. I love Nobuo Uematsu's music so much, but this game
         probably beat it or at least lo iguala in my personal clasifica. <br />
         <img
-          src="../images/cat37.jpeg"
+          src="/images/cat37.JPEG"
           alt="Sample header image"
           loading="lazy"
         />
@@ -231,23 +215,19 @@ export default function WinnerSection() {
         won't like it. But the story, the music and the graphics are just one of
         the best examples of art in videogames ever and ever.
       </p>
-      <img
-        src="../images/cat38.jpeg"
-        alt="Sample header image"
-        loading="lazy"
-      />
+      <img src="/images/cat38.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>sveglia raga si va a casaaa</figcaption>
       <Dialog
         isOpen={isDialogOpen}
         onClose={() => setIsDialogOpen(false)}
-        imageSrc="../images/cat16.JPEG"
+        imageSrc="/images/cat16.JPEG"
         caption="Me la sono inventato peró vi regalo un cutey gatto"
       />
 
       <Dialog
         isOpen={isSoulsDialogOpen}
         onClose={() => setIsSoulsDialogOpen(false)}
-        imageSrc="../images/cat17.JPEG"
+        imageSrc="/images/cat17.JPEG"
         captionJsx={
           <>
             I give you a cat in advance and warn you, this is me ranting on
@@ -277,7 +257,7 @@ export default function WinnerSection() {
       <Dialog
         isOpen={isManaDialogOpen}
         onClose={() => setIsManaDialogOpen(false)}
-        imageSrc="../images/cat33.jpeg"
+        imageSrc="/images/cat33.JPEG"
         caption="here's a cat for the mana-gement joke"
       />
     </section>
