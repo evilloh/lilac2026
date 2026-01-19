@@ -1,0 +1,132 @@
+:root {
+  --bg: #fbfbfd;
+  --surface: #ffffff;
+  --text: #121826;
+  --muted: #4b5563;
+  --faint: #6b7280;
+  --border: rgba(17, 24, 39, 0.12);
+  --shadow: 0 14px 40px rgba(17, 24, 39, 0.1);
+
+  --link: #0b5fff;
+  --link-visited: #6d28d9;
+  --focus: rgba(11, 95, 255, 0.25);
+
+  --accent: #0ea5e9;
+  --accent-2: #22c55e;
+
+  --code-bg: rgba(17, 24, 39, 0.06);
+  --callout-bg: rgba(14, 165, 233, 0.1);
+  --callout-border: rgba(14, 165, 233, 0.35);
+
+  --radius: 16px;
+  --radius-sm: 12px;
+
+  --content-max: 72ch;
+  --content-wide: 92ch;
+
+  --text-size: 1.0625rem;
+  --line: 1.75;
+
+  --gutter: clamp(16px, 4vw, 34px);
+  --top: clamp(20px, 6vw, 56px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1020;
+    --surface: #0f172a;
+    --text: #e5e7eb;
+    --muted: #cbd5e1;
+    --faint: #94a3b8;
+    --border: rgba(226, 232, 240, 0.14);
+    --shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+
+    --link: #7aa7ff;
+    --link-visited: #c4b5fd;
+    --focus: rgba(122, 167, 255, 0.28);
+
+    --code-bg: rgba(226, 232, 240, 0.08);
+    --callout-bg: rgba(14, 165, 233, 0.14);
+    --callout-border: rgba(14, 165, 233, 0.4);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(
+      900px 500px at 10% -10%,
+      rgba(14, 165, 233, 0.1),
+      transparent 60%
+    ),
+    radial-gradient(
+      800px 500px at 90% 0%,
+      rgba(34, 197, 94, 0.1),
+      transparent 55%
+    ),
+    var(--bg);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Helvetica,
+    Arial,
+    "Apple Color Emoji",
+    "Segoe UI Emoji";
+  font-size: var(--text-size);
+  line-height: var(--line);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+a:visited {
+  color: var(--link);
+}
+
+a:hover {
+  text-decoration-thickness: 0.12em;
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+  a {
+    color: inherit;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
