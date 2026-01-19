@@ -42,8 +42,16 @@ export default function AAASection() {
       <p>
         God of War Ragnarok was next
         <br />
-        <img src="../images/gow.JPG" alt="Sample header image" loading="lazy" />
+        <img
+          src="../images/gow.JPEG"
+          alt="Sample header image"
+          loading="lazy"
+        />
       </p>
+      <figcaption>
+        Ooops non ho voglia di andare a mettere la pennetta nella play per tirar
+        fuori gli screenshotss
+      </figcaption>
       <p>
         Such wow. It's like the first one but slightly better, keeping in mind
         that it's hard to improve the first. I couldn't get engaged. Yes, I'd
