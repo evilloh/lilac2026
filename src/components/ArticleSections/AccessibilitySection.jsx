@@ -11,7 +11,6 @@ export default function AccessibilitySection() {
       </p>
       <img src="/images/cat53.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>ma sta ancora parlando dei souls like?</figcaption>
-
       <p>
         Or at least is what I understand from my experience. I get it why people
         like those kind of games, the thrill, the stakes at high, etc. What I
@@ -27,13 +26,18 @@ export default function AccessibilitySection() {
         want to enjoy the game too! I want to see the art of Hollow Knight, I
         want to see the bosses of Dark souls, I want to see the story of Elden
         Ring. Well, this game is the perfect example of how you can make it
-        work. The game is really fun and the story is really well written, but I
-        want to emphasize that the game gives you the possibility to skip
-        everything. Texts, battles, levels, optional levels. And still you have
-        a good challange playing it. The difficulty is set by optional tasks
-        each level that make the level more intriguing and difficult.
+        work.
       </p>
-
+      <h2>Tactical Breach Wizards</h2>
+      <img src="/images/tbw.jpg" alt="Sample header image" loading="lazy" />
+      <figcaption>best humor ever</figcaption>{" "}
+      <p>
+        The game is really fun and the story is really well written, but I want
+        to emphasize that the game gives you the possibility to skip everything.
+        Texts, battles, levels, optional levels. And still you have a good
+        challange playing it. The difficulty is set by optional tasks each level
+        that make the level more intriguing and difficult.
+      </p>
       <img src="/images/cat55.JPEG" alt="Sample header image" loading="lazy" />
       <figcaption>zzzzzzzzzzzz HO DETTO ZZZZZZZZZZZZ</figcaption>
       <p>
