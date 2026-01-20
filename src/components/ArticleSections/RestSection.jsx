@@ -58,6 +58,10 @@ export default function RestSection() {
           fight amongst them when they meet? Here's a video:
         </li>
       </ul>
+      <video controls width="100%" style={{ maxWidth: "800px" }}>
+        <source src="/images/cat.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
       <img
         src="/images/catfinal.JPEG"
         alt="Sample header image"

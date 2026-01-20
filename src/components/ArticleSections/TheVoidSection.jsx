@@ -86,7 +86,7 @@ export default function TheVoidSection() {
         give the precision that make it much more fair.
       </p>
       <img
-        src="/images/returnal.jpg"
+        src="/images/returnal.JPG"
         alt="Sample header image"
         loading="lazy"
       />
@@ -102,7 +102,7 @@ export default function TheVoidSection() {
         guess it's a good design choice for marketing... ?)
       </p>
       <img
-        src="/images/returnal2.jpg"
+        src="/images/returnal2.JPG"
         alt="Sample header image"
         loading="lazy"
       />
