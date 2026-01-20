@@ -65,7 +65,7 @@ export default function AAASection() {
       <Dialog
         isOpen={isDialogOpen}
         onClose={() => setIsDialogOpen(false)}
-        imageSrc="/images/ff7-2.jpg"
+        imageSrc="/images/ff7-2.JPG"
         caption="cioé porcoggiuda che gattuso possa incularmi se questo non é meraviglioso da vedere"
       />
     </section>

@@ -6,7 +6,7 @@ export default function LetItOutSection() {
 
   const images = [
     {
-      src: "https://drive.google.com/thumbnail?id=1tKiPOMq2SBszNWn5BTHePuglkXuh30bV&sz=w2000",
+      src: "/images/ff7.JPG",
       caption: "Cioé vabbé io non ci credo che sta immage é un in game render",
     },
     { src: "/images/cat11.JPG", caption: "this is a cat too" },

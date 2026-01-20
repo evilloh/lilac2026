@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import Dialog from "../Dialog";
 
 export default function WinnerSection() {
@@ -233,12 +234,12 @@ export default function WinnerSection() {
             I give you a cat in advance and warn you, this is me ranting on
             soulslikes just because it's my lilac and I can do it, but you don't
             necessarily have to read it. If you're ready click{" "}
-            <a
-              href="/souls-rant.html"
+            <Link
+              to="/souls-rant"
               style={{ fontWeight: "700", textDecoration: "underline" }}
             >
               HERE
-            </a>
+            </Link>
             , otherwise close the window or go back clicking{" "}
             <span
               onClick={() => setIsSoulsDialogOpen(false)}

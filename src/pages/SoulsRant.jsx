@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import Dialog from "../components/Dialog";
 
 export default function SoulsRant() {
@@ -214,7 +215,7 @@ export default function SoulsRant() {
               Here a sexy Dia as prize for arrivare fino a qua
             </figcaption>
             <p>
-              <a href="/#bigrant">← Back to the Article</a>
+              <Link to="/#bigrant">← Back to the Article</Link>
             </p>
 
             <Dialog
